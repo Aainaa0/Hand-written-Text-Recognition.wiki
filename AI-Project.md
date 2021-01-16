@@ -2,7 +2,7 @@
 ## A. DEFINING THE PROJECT
 > **Project Summary**  
 
-**Customer:**  
+**Customer:** Edward Kumar  
 
 **Project name:** Handwritten Recognition Project  
 
