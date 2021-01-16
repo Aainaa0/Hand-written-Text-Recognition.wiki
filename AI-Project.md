@@ -121,7 +121,15 @@
 * Coding  
 ![Coding Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG)  
 > **Project Result**  
-*  [INSERT your output or result from your project]  
+*  input image:  
+![house handwritten](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/test.png)  
+* output:
+<pre><code>
+> python main.py
+Init with stored values from ../model/snapshot-38
+Recognized: "house"
+Probability: 0.96177125
+</code></pre>
 
 ## E. COMPLETING THE PROJECT  
 > **Closing Checklist**  
