@@ -12,10 +12,9 @@
 * Nur Alis Sophia binti Suhaimi
 * Muhammad Nur Irfan bin Azman
 > **Objectives:**
-* Break out the project goal into more specific objectives
-* [insert]
-* [insert]
-* [insert]
+* To develop a tool that will scan the inputted images and printed out extracted text as the output.
+* To develop a tool that can predict the handwritten character with above 90% probability.  
+
 ## B. PLANNING THE PROJECT
 > **Project Management Life-Cycle**
 * Work Breakdown Structure (WBS) 
@@ -74,9 +73,9 @@
 
 ## C. IMPLEMENTING THE PROJECT PLAN  
 > **Deliverables:**  
-* [insert] Define specific completed deliverables by the end of the project.
-* [insert]
-* [insert]  
+* Python code
+* Project documentation
+* Project best trained model
 > **Tasks and Estimated Costs**  
 <table>
  <tr>
