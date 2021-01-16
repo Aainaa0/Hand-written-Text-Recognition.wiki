@@ -75,7 +75,7 @@
 > **Deliverables:**  
 * Python code
 * Project documentation
-* Project best trained model
+* Best trained model
 > **Tasks and Estimated Costs**  
 <table>
  <tr>
