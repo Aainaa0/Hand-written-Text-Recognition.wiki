@@ -118,7 +118,8 @@
 ## D. EXECUTING THE PROJECT  
 > **Project Design and coding**  
 * [INSERT your Design - Diagrams]  
-* [INSERT your coding - screen capture of your coding]  
+* Coding  
+![Coding Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG)  
 2. **Project Result**  
 *  [INSERT your output or result from your project]  
 
