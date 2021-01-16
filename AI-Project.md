@@ -18,8 +18,9 @@
 * [insert]
 ## B. PLANNING THE PROJECT
 > **Project Management Life-Cycle**
-* [insert Work Breakdown Structure (WBS) for each of the given tasks with Gantt Chart (Screen capture & attached source file, excel or MS Project) for Scope and Plan Project Management. The Gantt Chart includes activities, milestones, summary tasks, Durations of tasks and, etc]    
-
+* [insert Work Breakdown Structure (WBS) for each of the given tasks with Gantt Chart (Screen capture & attached source file, excel or MS Project) for Scope and Plan Project Management. The Gantt Chart includes activities, milestones, summary tasks, Durations of tasks and, etc] 
+![Work Breakdown Structure Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/WBS%20Preview.PNG)     
+[Source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Work%20Breakdown%20Structure%20(WBS).mpp)
 > **Risk Identification Chart** (Quality, Cost, Time)  
 
 <table>
