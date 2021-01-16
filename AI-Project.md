@@ -120,7 +120,7 @@
 * [INSERT your Design - Diagrams]  
 * Coding  
 ![Coding Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG)  
-2. **Project Result**  
+> **Project Result**  
 *  [INSERT your output or result from your project]  
 
 ## E. COMPLETING THE PROJECT  
