@@ -1,6 +1,6 @@
 # PROJECT OVERVIEW
 ## A. DEFINING THE PROJECT
-1. **Project Summary**  
+> **Project Summary**  
 
 **Customer:**  
 
@@ -11,17 +11,17 @@
 * Aainaa Nabilah binti Rohaizad
 * Nur Alis Sophia binti Suhaimi
 * Muhammad Nur Irfan bin Azman
-2. **Objectives:**
+> **Objectives:**
 * Break out the project goal into more specific objectives
 * [insert]
 * [insert]
 * [insert]
 ## B. PLANNING THE PROJECT
-1. **Project Management Life-Cycle**
+> **Project Management Life-Cycle**
 * [insert Work Breakdown Structure (WBS) for each of the given tasks with Gantt Chart (Screen capture & attached source file, excel or MS Project) for Scope and Plan Project Management. The Gantt Chart includes activities, milestones, summary tasks, Durations of tasks and, etc]  
 [insert image]  
 
-2. **Risk Identification Chart** (Quality, Cost, Time)  
+> **Risk Identification Chart** (Quality, Cost, Time)  
 
 <table>
  <tr>
@@ -50,11 +50,11 @@
  </tr>
 </table>  
 
-3. **Project Planning Summary:**  
+> **Project Planning Summary:**  
   
 * [insert RAM Table include Resource Responsibility, Task/Deliverable (attach a Screen capture of the table).]
 * [Insert List for each of the members for their Roles and Responsibilities).]    
-4. **Project Planning Summary:**  
+> **Project Planning Summary:**  
 <table>
  <tr>
   <th>Modules/Components</th>
@@ -71,11 +71,11 @@
 </table>  
 
 ## C. IMPLEMENTING THE PROJECT PLAN  
-1. **Deliverables:**  
+> **Deliverables:**  
 * [insert] Define specific completed deliverables by the end of the project.
 * [insert]
 * [insert]  
-2. **Tasks and Estimated Costs**  
+> **Tasks and Estimated Costs**  
 <table>
  <tr>
   <th>Tasks</th>
@@ -99,7 +99,7 @@
  </tr>
 </table>  
 
-3. **Milestone Chart**  
+> **Milestone Chart**  
 <table>
  <tr>
   <th>Milestone</th>
@@ -114,14 +114,14 @@
 </table>  
 
 ## D. EXECUTING THE PROJECT  
-1. **Project Design and coding**  
+> **Project Design and coding**  
 * [INSERT your Design - Diagrams]  
 * [INSERT your coding - screen capture of your coding]  
 2. **Project Result**  
 *  [INSERT your output or result from your project]  
 
 ## E. COMPLETING THE PROJECT  
-**Closing Checklist**  
+> **Closing Checklist**  
 * i. [INSERT Acceptance/Project Completion Form Sign-Off (insert FORM)]  
 * ii. [INSERT Lessons Learned Document (insert DOC)]  
 * iii. [INSERT Final Project Report (insert REPORT))]  
