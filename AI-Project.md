@@ -60,8 +60,20 @@ Project management WBS is shown in the Gantt Chart below:
 
 ![](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/RAM6.PNG)   
 
-[source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Responsibility%20Assignment%20Matrix%20(RAM).xls)
-   
+[source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Responsibility%20Assignment%20Matrix%20(RAM).xls)    
+|     Roles              |        Person In Charge     |      Responsibility       |
+|     :---:              |           :---:             |           :---:           |
+| Project Manager        | Tan Yi Wen                  | Project managers play the lead role in planning, executing, monitoring, controlling and closing projects. Project managers are accountable for the entire project scope, project team, resources, and the success or failure of the project.                | 
+| Risk Manager           | Alis                    | The role of a Risk Manager is to communicate risk policies and processes for Lumineux Sdn. Bhd.. They provide hands-on development of risk models involving market, credit and operational risk, assure controls are operating effectively, and provide research and analytical support.                  |
+| Administrative Manager | Alis                    | Administrative Managers supervise administrative team members and ensure that daily office operations are performed in a seamless and efficient manner. Administrator manager needs to list all possible content that can be displayed in the document form  after each process in the hand-written text recognition project.         |
+| Financial Analyst        | Irfan              | Financial analysts are responsible for supporting administrative managers by managing and tracking the costs of hand-written text recognition projects, preparing budget documents. For example, Special Project Reports and OSI Budget Change Proposals, reviewing budget/contract expenditures, and collecting and our reporting financial metrics. This includes reconciling the accounting and Work Breakdown Structure cost management processes and developing financial management policies and procedures.              | 
+| Quality Manager           | Irfan             | Quality Manager provides insight into the hand-written text recognition project and contractor methods of doing business by reviewing process and product activities for adherence to standards and plans. Quality Manager have to Understand customer needs and requirements to develop effective quality control processes
+| Technical Manager | Aainaa              | Technical Manager is responsible for making key decisions for technical issues related to the company after considering everything from cost to quality of hardware or software. The technical manager must provide guidance for all members of the team when it comes to designing, implementing, and updating software.                  |
+| System Enigineer | Aainaa| System Engineer has responsibility in managing and monitoring all installed systems and infrastructure, Installing, configuring, testing and maintaining operating systems, application software and system management tools, as well as ensuring the highest levels of systems and infrastructure availability.                 |
+| Implementation Manager        | Aainaa             | Implementation project manager is responsible for managing a team of implementation specialists, who develop new software or configure new hardware for the client. They ensure teams are on task and team deadlines are met.       | 
+| Test Manager           | Irfan             | Test manager is responsible for the planning, coordination, and control of various test activities. They first create a test process and test strategy that analyzes which test methods and tools are suitable and used for test activities.      |
+| Configuration Manager | Tan Yi Wen           | Configuration Manager has responsibility to Identify, organize, and control software and hardware configuration changes. Identify and coordinate processes for version management, system build, backup and recovery, archiving, and change management. Support and facilitate auditing and reporting.                 |
+
 > **Project Planning Summary:**  
 <table>
  <tr>
@@ -83,49 +95,56 @@ Project management WBS is shown in the Gantt Chart below:
 * Python code
 * Project documentation
 * Best trained model
-> **Tasks and Estimated Costs**  
-<table>
- <tr>
-  <th>Tasks</th>
-  <th>Estimated Costs</th>
-  <th>Notes</th>
- </tr>
- <tr>
-  <td></td>
-  <td></td>
-  <td></td>
- </tr>
- <tr>
-  <td></td>
-  <td></td>
-  <td></td>
- </tr>
- <tr>
-  <th>TOTAL</th>
-  <td></td>
-  <td></td>
- </tr>
-</table>  
+> **Tasks and Estimated Costs**   
+  
+|     Task              |        Estimated Costs (RM)    |      Notes       |
+|     :---:              |           :---:             |           :---:           |
+| Software      | 5,000.00  |               | 
+| Scanner   | 6,000.00 |                 |
+| Computer | 12,000.00 |                  |
+| Database | 1,800.00 |                 |
+| Travel Expenses | 50,000.00 |                  |
+| Rentals | 160,000.00 |                  |
+| Wages | 12,000.00 |                  |
+| Advertising | 150,000.00 |                  |
+| Maintenance | 16,000.00 |                  |
+| Insurance | 8,000.00 |                  |
+| Building Rent | 4,500.00 |                  |
+| IT Services | 2,000.00 |                  |
+| Data Collection | 500,000.00  |                   |
+| Conseptual Design | 6,000.00  |                  |
+| Preliminary Design | 15,000.00  |                   |
+| Final Design | 1,000.00  |                 |
+| Construction Labor | 12,000.00  |                   |
+| Construction Supervision | 10,000.00  |                   |
+| Materials | 50,000.00  |                  |
+| Permits | 300.00  |                  |
+| Surveys | 2,000.00  |               |
+| Architectual Design | 18,000.00  | Overall design of the project  |
+| Rentals | 10,000.00  |  Rentals used such as hardware rent and building rent.  |
+| Software | 1,000.00  | Software used to develop the project.    |
+| Indirect Costs | 128,000.00 |                  |
+|  TOTAL      | 1,180,600.00   |      |          
 
-> **Milestone Chart**  
-<table>
- <tr>
-  <th>Milestone</th>
-  <th>Scheduled Completion</th>
-  <th>Actual Completion</th>
- </tr>
- <tr>
-  <td></td>
-  <td></td>
-  <td></td>
- </tr>
-</table>  
+> **Milestone Chart**   
+  
+|     Milestone              |       Scheduled Completion     |      Actual Completion       |
+|     :---:                   |           :---:             |           :---:           |
+|   Planning and Analysis      | 5/11/2020                  | 4/11/2020                | 
+|  Design and Implementation   | 24/12/2020                  | 24/12/2020                  |
+| Testing                     | 11/1/2020                    | 10/1/2020                  |
+| Requirement and Maintenance | 20/1/2020                    | 20/1/2020                  |     
+
+> **Microsoft Project** 
+<img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/GanttChart.PNG" width=70% alt="Gantt chart"> 
 
 ## D. EXECUTING THE PROJECT  
 > **Project Design and coding**  
 * [INSERT your Design - Diagrams]  
-* Coding  
-![Coding Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG)  
+* Coding     
+<!--- ![Coding Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG)  --->
+<img src="https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG" width=70% alt="Coding preview">    
+ 
 > **Project Result**  
 *  input image:  
 ![house handwritten](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/test.png)  
