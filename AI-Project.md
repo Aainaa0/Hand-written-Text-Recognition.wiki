@@ -28,11 +28,11 @@ The project management life cycle is represented and documented in the form of G
 
 The WBS is the Work Breakdown Structure. It is a hierarchical representation of the elements (tasks) that comprise a project. WBS of our project is shown below:  
 
-<img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/main/PMP/assets/WBS.png" width="70%" alt="Work Breakdown Structure">
+<img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/main/PMP/assets/WBS.png" width="90%" alt="Work Breakdown Structure">
    
 Project management WBS is shown in the Gantt Chart below:   
-<img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/main/PMP/assets/WBS_GC_new.PNG" width="70%" alt="Work Breakdown Structure Preview">  
-<!-- <img src="https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/WBS%20Preview.PNG" width="70%" alt="Work Breakdown Structure Preview"> -->
+<img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/main/PMP/assets/WBS_GC_new.PNG" width="90%" alt="Work Breakdown Structure Preview">  
+<!-- <img src="https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/WBS%20Preview.PNG" width="90%" alt="Work Breakdown Structure Preview"> -->
   
 [Source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Work%20Breakdown%20Structure%20(WBS).mpp)
 > **Risk Identification Chart** (Quality, Cost, Time)    
