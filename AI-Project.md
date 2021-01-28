@@ -73,22 +73,6 @@ Project management WBS is shown in the Gantt Chart below:
 
 [source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Responsibility%20Assignment%20Matrix%20(RAM).xls)  
 
-### Project Planning Summary:  
-<table>
- <tr>
-  <th>Modules/Components</th>
-  <th>Budget</th>
-  <th>Schedule</th>
-  <th>Responsibility</th>
- </tr>
- <tr>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
- </tr>
-</table>  
-
 ## C. IMPLEMENTING THE PROJECT PLAN  
 ### Deliverables:  
 * Python code
