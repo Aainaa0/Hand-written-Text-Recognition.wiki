@@ -136,14 +136,14 @@ Project management WBS is shown in the Gantt Chart below:
 | Requirement and Maintenance | 20/1/2020                    | 20/1/2020                  |     
 
 > **Microsoft Project** 
-<img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/GanttChart.PNG" width=70% alt="Gantt chart"> 
+<img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/GanttChart.PNG" width=90% alt="Gantt chart"> 
 
 ## D. EXECUTING THE PROJECT  
 > **Project Design and coding**  
 * [INSERT your Design - Diagrams]  
 * Coding     
 <!--- ![Coding Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG)  --->
-<img src="https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG" width=70% alt="Coding preview">    
+<img src="https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG" width=90% alt="Coding preview">    
  
 > **Project Result**  
 *  input image:  
