@@ -1,28 +1,28 @@
 # PROJECT OVERVIEW
 ## A. DEFINING THE PROJECT
-> **Project Summary**    
+### **Project Summary**    
 
 Hand-written Text Recognition (HTR) is a special type of OCR which deals with the ability of computer to recognize the letters written by human. HTR has become a vital part of robotics vision for its application in enormous sectors of life like smart education, autonomous driving, purchasing process, digitizing paper based process and many other areas. It has a lot of prominent applications such as National ID number recognition, post office automation, automatic plate recognition system for vehicles, online banking, parking lot management system, and many more.
 
 In this project, we will focus on the hand-written text recognition module. 
 
-**Customer:** Samsung  
+### Customer: SAMSUNG  
 
-**Project name:** Handwritten Recognition Project  
+### Project name: Handwritten Text Recognition Project  
 
-**Team members:** 
+### Team members:
 * Tan Yi Wen
 * Aainaa Nabilah binti Rohaizad
 * Nur Alis Sophia binti Suhaimi
 * Muhammad Nur Irfan bin Azman
-> **Objectives:**
+### Objectives:
 * To develop a tool that will scan the inputted images and printed out extracted text as the output.
 * To develop a tool that can predict the handwritten character with above 90% probability.
 * To develop an Artificial Intelligence system that are able to detect user's handwritten characters or words.
 * To construct a tool that takes an image from it as an input and extracts characters (alphabets, digits, symbols).  
 
 ## B. PLANNING THE PROJECT
-> **Project Management Life-Cycle**   
+### Project Management Life-Cycle
 
 The project management life cycle is represented and documented in the form of Gantt Chart. A Gantt chart is a project management tool assisting in the planning, showing start and end dates, as well as dependencies, scheduling and deadlines, including how much of the task is completed per stage and who is the task owner.
 
@@ -35,17 +35,15 @@ Project management WBS is shown in the Gantt Chart below:
 <!-- <img src="https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/WBS%20Preview.PNG" width="90%" alt="Work Breakdown Structure Preview"> -->
   
 [Source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Work%20Breakdown%20Structure%20(WBS).mpp)
-> **Risk Identification Chart** (Quality, Cost, Time)    
+### Risk Identification Chart (Quality, Cost, Time)    
 
 | Control Element | What is likely to go wrong? | How and when will I know? | What will I do about it? |
 |     :---:       |           :---:             |           :---:           |           :---:          |
 | Quality         | The system unable to detect messy hand-written text     | How: The result output is wrong. <br><br> When: During testing phase. | Put more effort in collecting data and increase the data set every day until a satisfactory result is determined.   |
 | Cost            | Project runs over budget                    | How: Not enough costs to continue. the project. <br><br> When: During project implementation phase. | After coming up with an agreed budget with the client, we must manage the expenditure carefully, Expenditure must be controlled to ensure that the project is completed without overbudget.  |
-| Time            |    Project do not follow the milestone.  | How: The progress of project stuck in certain task. <br><br> When: During project implementation phase. |  Assign other team member to help with that certain task.      |
-
-> **Project Planning Summary:**  
+| Time            |    Project do not follow the milestone.  | How: The progress of project stuck in certain task. <br><br> When: During project implementation phase. |  Assign other team member to help with that certain task.      |  
   
-* Responsibility Assignment Matrix (RAM)   
+### Responsibility Assignment Matrix (RAM)   
 <!-- ![Responsibility Assignment Matrix Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/RAM%20Preview.PNG)  --->    
    
 ![](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/RAM1.PNG)
@@ -59,8 +57,7 @@ Project management WBS is shown in the Gantt Chart below:
 ![](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/RAM5.PNG)
 
 ![](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/RAM6.PNG)   
-
-[source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Responsibility%20Assignment%20Matrix%20(RAM).xls)    
+  
 |     Roles              |        Person In Charge     |      Responsibility       |
 |     :---:              |           :---:             |           :---:           |
 | Project Manager        | Tan Yi Wen                  | Project managers play the lead role in planning, executing, monitoring, controlling and closing projects. Project managers are accountable for the entire project scope, project team, resources, and the success or failure of the project.                | 
@@ -72,9 +69,11 @@ Project management WBS is shown in the Gantt Chart below:
 | System Enigineer | Aainaa| System Engineer has responsibility in managing and monitoring all installed systems and infrastructure, Installing, configuring, testing and maintaining operating systems, application software and system management tools, as well as ensuring the highest levels of systems and infrastructure availability.                 |
 | Implementation Manager        | Aainaa             | Implementation project manager is responsible for managing a team of implementation specialists, who develop new software or configure new hardware for the client. They ensure teams are on task and team deadlines are met.       | 
 | Test Manager           | Irfan             | Test manager is responsible for the planning, coordination, and control of various test activities. They first create a test process and test strategy that analyzes which test methods and tools are suitable and used for test activities.      |
-| Configuration Manager | Tan Yi Wen           | Configuration Manager has responsibility to Identify, organize, and control software and hardware configuration changes. Identify and coordinate processes for version management, system build, backup and recovery, archiving, and change management. Support and facilitate auditing and reporting.                 |
+| Configuration Manager | Tan Yi Wen           | Configuration Manager has responsibility to Identify, organize, and control software and hardware configuration changes. Identify and coordinate processes for version management, system build, backup and recovery, archiving, and change management. Support and facilitate auditing and reporting.                 |         
 
-> **Project Planning Summary:**  
+[source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Responsibility%20Assignment%20Matrix%20(RAM).xls)  
+
+### Project Planning Summary:  
 <table>
  <tr>
   <th>Modules/Components</th>
