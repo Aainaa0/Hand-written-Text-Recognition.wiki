@@ -133,8 +133,7 @@ Project management WBS is shown in the Gantt Chart below:
 ### Project Result  
 <h4>1. input image: </h4>      
 ![house handwritten](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/test.png)     
-    
- 
+<img src="https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/test.png">
 <h4>2. output: </h4>
 <pre><code>
 > python main.py
