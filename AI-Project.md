@@ -165,7 +165,7 @@ Probability: 0.96177125
 <img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/LessonLearnt.PNG" width=70%>     
    
 <h4> 3. Final Project Report</h4>
-**Hand-written Text Recognition**
+Hand-written Text Recognition
 
 <h5>3.1 PROJECT OBJECTIVES</h5>
 The Hand-written Text Recognition (HTR) System developed by Lumineux Sdn. Bhd. was intended:
