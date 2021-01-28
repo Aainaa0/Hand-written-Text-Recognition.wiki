@@ -160,8 +160,10 @@ Probability: 0.96177125
 * 1. Customer Acceptance/Project Completion Form \[ [source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Customer%20Acceptance%20Form.pdf)  \]    
 <img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/CustomerAcceptance.PNG" width=70%>
 
-* ii. Lessons Learned Document \[ [source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Lesson%20Learned%20Report.pdf) \]   
-* iii. [INSERT Final Project Report (insert REPORT))]  
+* ii. Lessons Learned Document \[ [source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Lesson%20Learned%20Report.pdf) \]    
+<img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/LessonLearnt.PNG" width=70%>   
+   
+* iii. [INSERT Final Project Report (insert REPORT))]   
 * iv. [IClose Contract (insert CONTRACT))]  
 
 ## PROJECT PRESENTATION  
