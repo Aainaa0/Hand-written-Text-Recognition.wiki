@@ -123,17 +123,17 @@ Project management WBS is shown in the Gantt Chart below:
 
 ## D. EXECUTING THE PROJECT  
 ### Project Design and coding  
-<h4> Flowchart diagram </h4>   
+<h4>1. Flowchart diagram </h4>   
 <img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/flowchart.jpg" width=90% alt="Coding preview">    
 
-<h4> Coding </h4>     
+<h4>2. Coding </h4>     
 <!--- ![Coding Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG)  --->
 <img src="https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG" width=90% alt="Coding preview">    
  
 ### Project Result  
-<h4>  input image: </h4>  
+<h4>1. input image: </h4>  
 ![house handwritten](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/test.png)  
-<h4> output: </h4>
+<h4>2. output: </h4>
 <pre><code>
 > python main.py
 Init with stored values from ../model/snapshot-38
