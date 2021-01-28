@@ -182,7 +182,8 @@ The project members stick to the plan as in Gantt Chart and all progress are on 
 
 <h5>3.4 ORIGINAL AND ACTUAL BUDGET</h5>
 The actual budget is RM 1,079,440.00, which is RM 101,160 less than the estimate budget costs.
-### Tasks and Estimated Costs
+### Tasks and Estimated Costs    
+
 |     Task              |        Estimated Costs (RM)     |      Actual Costs (RM)       |
 |     :---:              |           :---:             |           :---:           |
 | Software      | 5,000.00  |     4,500.00          | 
