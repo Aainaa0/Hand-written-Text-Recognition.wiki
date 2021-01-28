@@ -46,9 +46,22 @@ Project management WBS is shown in the Gantt Chart below:
 > **Project Planning Summary:**  
   
 * Responsibility Assignment Matrix (RAM)   
-![Responsibility Assignment Matrix Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/RAM%20Preview.PNG)  
+<!-- ![Responsibility Assignment Matrix Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/RAM%20Preview.PNG)  --->    
+   
+![](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/RAM1.PNG)
+
+![](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/RAM2.PNG)
+
+![](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/RAM3.PNG)
+
+![](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/RAM4.PNG)
+
+![](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/RAM5.PNG)
+
+![](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/RAM6.PNG)   
+
 [source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Responsibility%20Assignment%20Matrix%20(RAM).xls)
-* [Insert List for each of the members for their Roles and Responsibilities).]    
+   
 > **Project Planning Summary:**  
 <table>
  <tr>
