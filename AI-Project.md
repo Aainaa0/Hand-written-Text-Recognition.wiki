@@ -90,11 +90,11 @@ Project management WBS is shown in the Gantt Chart below:
 </table>  
 
 ## C. IMPLEMENTING THE PROJECT PLAN  
-> **Deliverables:**  
+### Deliverables:  
 * Python code
 * Project documentation
 * Best trained model
-> **Tasks and Estimated Costs**   
+### Tasks and Estimated Costs   
   
 |     Task              |        Estimated Costs (RM)    |      Notes       |
 |     :---:              |           :---:             |           :---:           |
@@ -125,7 +125,7 @@ Project management WBS is shown in the Gantt Chart below:
 | Indirect Costs | 128,000.00 |                  |
 |  TOTAL      | 1,180,600.00   |      |          
 
-> **Milestone Chart**   
+### Milestone Chart   
   
 |     Milestone              |       Scheduled Completion     |      Actual Completion       |
 |     :---:                   |           :---:             |           :---:           |
@@ -134,17 +134,17 @@ Project management WBS is shown in the Gantt Chart below:
 | Testing                     | 11/1/2020                    | 10/1/2020                  |
 | Requirement and Maintenance | 20/1/2020                    | 20/1/2020                  |     
 
-> **Microsoft Project** 
+### Microsoft Project 
 <img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/GanttChart.PNG" width=90% alt="Gantt chart"> 
 
 ## D. EXECUTING THE PROJECT  
-> **Project Design and coding**  
+### Project Design and coding  
 * [INSERT your Design - Diagrams]  
 * Coding     
 <!--- ![Coding Preview](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG)  --->
 <img src="https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/Coding%20Preview.PNG" width=90% alt="Coding preview">    
  
-> **Project Result**  
+### Project Result  
 *  input image:  
 ![house handwritten](https://raw.githubusercontent.com/supcicak0/Hand-written-Text-Recognition/wiki-stuff/test.png)  
 * output:
@@ -156,7 +156,7 @@ Probability: 0.96177125
 </code></pre>
 
 ## E. COMPLETING THE PROJECT  
-> **Closing Checklist**  
+### Closing Checklist  
 * i. Customer Acceptance/Project Completion Form \[ [source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Customer%20Acceptance%20Form.pdf)  \]
 * ii. Lessons Learned Document \[ [source](https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/Lesson%20Learned%20Report.pdf) \]   
 * iii. [INSERT Final Project Report (insert REPORT))]  
