@@ -222,4 +222,6 @@ The success criteria listed in the project scope management is to complete the p
 <img src="https://github.com/supcicak0/Hand-written-Text-Recognition/blob/wiki-stuff/PMP/assets/ContractClosure.PNG" width=70%>
 
 ## PROJECT PRESENTATION  
-* [Embed youtube video] or [insert your youtube video link like the example below]
+Below is the link to our presentation video:
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/jD5JUDGfaD8/0.jpg)](https://youtu.be/jD5JUDGfaD8)
